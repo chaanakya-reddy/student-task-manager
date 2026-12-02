@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple student task manager to organize daily tasks.">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div><p class="eyebrow">STAY ORGANIZED</p><h1>Student Task Manager</h1><p class="subtitle">Plan your day, one task at a time.</p></div>
+      <div class="date" id="today"></div>
+    </header>
+    <section class="summary" aria-label="Task summary">
+      <article class="stat"><span id="totalCount">0</span><p>Total tasks</p></article>
+      <article class="stat"><span id="pendingCount">0</span><p>Pending</p></article>
+      <article class="stat"><span id="completedCount">0</span><p>Completed</p></article>
+    </section>
+    <section class="task-panel">
+      <h2>Add a task</h2>
+      <form id="taskForm"><label class="sr-only" for="taskInput">Task description</label><input id="taskInput" type="text" placeholder="What do you need to do?" maxlength="100" required><button type="submit">Add task</button></form>
+      <div class="toolbar"><h2>Your tasks</h2><label class="sr-only" for="filterSelect">Filter tasks</label><select id="filterSelect"><option value="all">All tasks</option><option value="pending">Pending</option><option value="completed">Completed</option></select></div>
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+      <p id="emptyMessage" class="empty">No tasks yet. Add your first task above!</p>
+    </section>
+    <footer>Made for students · Your tasks are saved in this browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
