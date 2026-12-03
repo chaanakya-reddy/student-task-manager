@@ -15,3 +15,7 @@ A responsive attendance dashboard for recording class sessions, tracking attenda
 
 Open `index.html` in a modern browser while connected to the internet. React, Babel, Tailwind CSS, and the fonts are loaded from CDNs; no local build step or package installation is required.
 
+
+## Feature Update
+
+This project is prepared with the feature-update branch workflow.
